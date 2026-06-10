@@ -4,7 +4,6 @@ import { motion, useInView } from 'motion/react';
 const features = [
   { icon: '🎯', title: "Personalized Programs", desc: "No two members get the same routine" },
   { icon: '💎', title: "Premium Facilities", desc: "Top-tier equipment and environment" },
-  { icon: '🔐', title: "Secure Lockers", desc: "Keep your valuables safe while you train" },
   { icon: '📊', title: "Progress Tracking", desc: "We measure what matters" },
   { icon: '⏰', title: "Flexible Hours", desc: "Open from 5AM to 10PM daily" },
   { icon: '🚗', title: "Free Parking", desc: "No stress before your workout" },

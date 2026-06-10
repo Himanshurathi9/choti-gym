@@ -9,7 +9,6 @@ const plans = [
     price: "Contact for Price",
     features: [
       "Full Gym Access",
-      "Locker Access",
       "Basic Guidance"
     ],
     popular: false,
@@ -99,7 +98,7 @@ export const Pricing = () => {
         </div>
 
         <p className="text-center text-text-muted mt-16 font-inter text-sm">
-          All plans include full gym access, locker room, and free parking. Ask about student discounts.
+          All plans include full gym access and free parking. Ask about student discounts.
         </p>
       </div>
     </section>
